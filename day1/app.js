@@ -42,7 +42,7 @@
 // console.log(banana(10 , 20)) //it still works 
 
 
-// you can mix  export both the things like this : 
+// you can export both named and default functions together , named in braces and default as simply 
 
 
 // import findremainder , {add , sub} from "./math.js";
