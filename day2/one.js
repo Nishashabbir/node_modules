@@ -22,7 +22,7 @@
 //     console.log("item is pushed")
 //     return cart.push(item)
     // we wanted to know either the item is pushed or not but we can't see it because we are returning the cart and not the console.log statement so we can just remove the return statement and then it will work
-}
+// }
 
 // export function getcart() {
 //     console.log("here is the cart : ")
